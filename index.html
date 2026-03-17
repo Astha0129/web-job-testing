@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zonal Stellar | Ultimate Job & Prep Portal</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body class="dark-theme">
+    <div id="app-container">
+        <!-- Sidebar Navigation -->
+        <nav id="sidebar">
+            <div class="brand">
+                <i data-lucide="rocket" class="brand-icon"></i>
+                <span class="brand-text">Zonal Stellar</span>
+            </div>
+            
+            <div class="nav-section">
+                <span class="nav-label">Main</span>
+                <button class="nav-btn active" data-target="dashboard">
+                    <i data-lucide="layout-dashboard"></i> Dashboard
+                </button>
+                <button class="nav-btn" data-target="job-portal">
+                    <i data-lucide="briefcase"></i> Job Portal
+                </button>
+                <button class="nav-btn" data-target="companies">
+                    <i data-lucide="building-2"></i> Companies
+                </button>
+            </div>
+
+            <div class="nav-section">
+                <span class="nav-label">Preparation Focus</span>
+                <button class="nav-btn" data-target="prep-dsa">
+                    <i data-lucide="code-2"></i> DSA Sheets
+                </button>
+                <button class="nav-btn" data-target="prep-aptitude">
+                    <i data-lucide="brain-circuit"></i> Aptitude
+                </button>
+                <button class="nav-btn" data-target="prep-tech">
+                    <i data-lucide="terminal-square"></i> Core CS Subjects
+                </button>
+                <button class="nav-btn" data-target="prep-hr">
+                    <i data-lucide="users"></i> HR Interview
+                </button>
+            </div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main id="main-content">
+            <header class="topbar">
+                <div class="search-bar">
+                    <i data-lucide="search"></i>
+                    <input type="text" placeholder="Search jobs, questions, or companies...">
+                </div>
+                <div class="user-profile">
+                    <button class="icon-btn" id="theme-toggle" title="Toggle Theme"><i data-lucide="sun"></i></button>
+                    <button class="icon-btn"><i data-lucide="bell"></i></button>
+                    <div class="avatar">
+                        <img src="https://ui-avatars.com/api/?name=User&background=6366f1&color=fff" alt="User Avatar">
+                    </div>
+                </div>
+            </header>
+
+            <div id="view-container" class="view-container">
+                <!-- Dynamic views injected here by app.js -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="./js/data.js"></script>
+    <script src="./js/components.js"></script>
+    <script src="./js/app.js"></script>
+</body>
+</html>
